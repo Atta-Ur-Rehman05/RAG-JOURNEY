@@ -11,3 +11,6 @@ wheels/
 
 # sectrets
 .env
+
+# Local Qdrant database
+qdrant_storage/
