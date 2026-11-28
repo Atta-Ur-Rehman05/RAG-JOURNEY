@@ -18,4 +18,5 @@ members = [
     "langchain-journey/vectordb_setup",
     "langchain-journey/ingestion_pipline",
     "streamlit_tutorial",
+    "text_summarizer",
 ]
