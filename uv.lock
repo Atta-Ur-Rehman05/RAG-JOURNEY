@@ -12,6 +12,7 @@ members = [
     "langchain-journey",
     "rag-journey",
     "streamlit-tutorial",
+    "text-classifier",
     "text-summarizer",
     "vectordb-setup",
 ]
@@ -2180,6 +2181,31 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/47/c6/ee486fd809e357697ee8a44d3d69222b344920433d3b6666ccd9b374630c/tenacity-9.1.4.tar.gz", hash = "sha256:adb31d4c263f2bd041081ab33b498309a57c77f9acf2db65aadf0898179cf93a", size = 49413, upload-time = "2026-02-07T10:45:33.841Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/d7/c1/eb8f9debc45d3b7918a32ab756658a0904732f75e555402972246b0b8e71/tenacity-9.1.4-py3-none-any.whl", hash = "sha256:6095a360c919085f28c6527de529e76a06ad89b23659fa881ae0649b867a9d55", size = 28926, upload-time = "2026-02-07T10:45:32.24Z" },
+]
+
+[[package]]
+name = "text-classifier"
+version = "0.1.0"
+source = { virtual = "text-classifier" }
+dependencies = [
+    { name = "google-genai" },
+    { name = "langchain" },
+    { name = "langchain-core" },
+    { name = "langchain-google-genai" },
+    { name = "pydantic" },
+    { name = "python-dotenv" },
+    { name = "streamlit" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "google-genai", specifier = ">=3.3.0" },
+    { name = "langchain", specifier = ">=1.5.0" },
+    { name = "langchain-core", specifier = ">=1.8.1" },
+    { name = "langchain-google-genai", specifier = ">=4.5.0" },
+    { name = "pydantic", specifier = ">=2.13.5" },
+    { name = "python-dotenv", specifier = ">=1.2.4" },
+    { name = "streamlit", specifier = ">=1.67.0" },
 ]
 
 [[package]]

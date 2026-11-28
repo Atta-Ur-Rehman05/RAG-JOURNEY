@@ -1,0 +1,15 @@
+[project]
+name = "text-classifier"
+version = "0.1.0"
+description = "AI-Powered Text Classification Application using Streamlit, Gemini, and LangChain"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "google-genai>=3.3.0",
+    "langchain>=1.5.0",
+    "langchain-core>=1.8.1",
+    "langchain-google-genai>=4.5.0",
+    "pydantic>=2.13.5",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.67.0",
+]

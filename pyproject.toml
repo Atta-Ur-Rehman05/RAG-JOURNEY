@@ -19,4 +19,5 @@ members = [
     "langchain-journey/ingestion_pipline",
     "streamlit_tutorial",
     "text_summarizer",
+    "text-classifier",
 ]
